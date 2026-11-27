@@ -1,5 +1,7 @@
 # Canvas Editor
 
+Note on Canvas Editor development: This project is not abandoned. A V2 of Canvas Editor is currently in the works. Im making sure it's perfect before release.
+
 Chart Editor for Project SEKAI and Sonolus. 
 Supports almost any file type (as long as it's PJSK), and adds a lot more features than the normal MikuMikuWorld!
 
